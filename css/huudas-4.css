@@ -1,0 +1,275 @@
+/* huudas 4 */
+.huudas-4 {
+  margin: 115.2px 32px;
+}
+.huudas-4-tolgoi {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+.une-jijig {
+  color: #236679;
+  font-size: 10.88px;
+}
+.une-garchig {
+  color: #17333a;
+  font-size: 64px;
+  margin-top: 12px;
+}
+.une-tailbar {
+  color: #53696e;
+  font-size: 16px;
+  margin: 20px;
+  max-width: 640px;
+  line-height: 1.6;
+}
+.bagtsuud {
+  margin: 48px 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.bagts-1,
+.bagts-2,
+.bagts-3 {
+  box-sizing: border-box;
+  width: 392px;
+  min-height: 532px;
+  background: #fff;
+  border: 1px solid #d5dcdc;
+  border-radius: 18px;
+  display: flex;
+}
+
+.bagts-1-dotor {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.bagts-1-ner {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: #17333a;
+}
+
+.bagts-1-tailbar {
+  margin: 8px 0 0;
+  font-size: 16px;
+  color: #5b6b6e;
+}
+
+.bagts-1-une {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 24px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e3ecec;
+}
+.bagts-1-dollar {
+  font-size: 20px;
+  font-weight: 800;
+  color: #17333a;
+}
+.bagts-1-too {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1;
+  color: #17333a;
+}
+.neg-hun {
+  font-size: 14px;
+  color: #5b6b6e;
+}
+
+.bagts-1-jagsaalt {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.bagts-1-jagsaalt li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  color: #5b6b6e;
+}
+
+.temdeg {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #e6efbf;
+  color: #17333a;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.songoh-tovch {
+  margin-top: auto;
+  padding: 18px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  color: #17333a;
+  border: 1px solid #d5dcdc;
+  border-radius: 999px;
+}
+.songoh-tovch:hover {
+  background: #d7ed86;
+  border-color: #d7ed86;
+}
+.bagts-3-dotor {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.bagts-3-ner {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: #17333a;
+}
+
+.bagts-3-tailbar {
+  margin: 8px 0 0;
+  font-size: 16px;
+  color: #5b6b6e;
+}
+
+.bagts-3-une {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 24px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e3ecec;
+}
+.bagts-3-dollar {
+  font-size: 20px;
+  font-weight: 800;
+  color: #17333a;
+}
+.bagts-3-too {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1;
+  color: #17333a;
+}
+
+.bagts-3-jagsaalt {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.bagts-3-jagsaalt li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  color: #5b6b6e;
+}
+
+.bagts-2-dotor {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
+}
+.bagts-2-ner {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: #fff;
+}
+.bagts-2-tailbar {
+  margin: 8px 0 0;
+  font-size: 16px;
+  color: #c5d3d0;
+}
+.bagts-2-une {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 24px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+.bagts-2-dollar {
+  font-size: 20px;
+  font-weight: 800;
+  color: #fff;
+}
+.bagts-2-too {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1;
+  color: #fff;
+}
+.bagts-2-jagsaalt {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.bagts-2-jagsaalt li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  color: #c5d3d0;
+}
+.bagts-2.ontsloh {
+  min-height: 580px;
+  background: #1d2e30;
+  border-color: #1d2e30;
+}
+.bagts-2 .neg-hun {
+  color: #c5d3d0;
+}
+.bagts-2 .temdeg {
+  background: #d7ed86;
+}
+.aldartai {
+  margin: 0 0 12px;
+  color: #d7ed86;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.songogdson {
+  background: #d7ed86;
+  border-color: #d7ed86;
+}
+.une-temdeglel {
+  text-align: center;
+  color: #5b6b6e;
+  font-size: 12px;
+  margin: 0;
+}

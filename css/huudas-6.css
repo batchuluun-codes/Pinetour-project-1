@@ -1,0 +1,81 @@
+/* huudas 6 */
+.huudas-6 {
+  padding: 48px 32px;
+}
+.huudas-6-dotor {
+  margin: 0;
+  width: 100%;
+  min-height: 352px;
+  padding: 64px 56px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 48px;
+  background-color: #1f3740;
+  background-image: radial-gradient(
+    circle at 75% 15%,
+    rgba(60, 110, 125, 0.55),
+    transparent 45%
+  );
+  border-radius: 28px;
+}
+.duudlaga-bichig {
+  margin: 0;
+  max-width: 720px;
+}
+.duudlaga-jijig {
+  margin: 0;
+  color: #e3f59a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.duudlaga-garchig {
+  margin: 0;
+  padding-top: 16px;
+  color: white;
+  font-size: 62px;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+.duudlaga-tailbar {
+  margin: 0;
+  padding-top: 24px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 15px;
+  line-height: 1.75;
+}
+.duudlaga-tovchnuud {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.duudlaga-tovchnuud p {
+  margin: 0;
+}
+.duudlaga-tovch-1,
+.duudlaga-tovch-2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 52px;
+  padding: 0 24px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.duudlaga-tovch-1 {
+  background-color: #e3f59a;
+  color: #17333a;
+}
+.duudlaga-tovch-2 {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: white;
+}

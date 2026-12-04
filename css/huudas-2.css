@@ -1,0 +1,107 @@
+/* huudas 2 */
+.huudas-2-tolgoi {
+  margin: 0;
+  padding: 115px 32px 115px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.huudas-2-zuun p {
+  margin: 0;
+  color: #236679;
+  font-size: 11px;
+}
+.huudas-2-zuun h3 {
+  margin: 0;
+  color: #17333a;
+  font-size: 64px;
+}
+.huudas-2-baruun {
+  margin-right: 30px;
+  color: #53696e;
+}
+
+.huudas-2-gol {
+  margin: 32px 64px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 520px;
+  gap: 20px;
+}
+
+.kart {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 18px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 32px;
+}
+
+.kart p,
+.kart h3 {
+  margin: 0;
+}
+
+.kart-deed {
+  display: flex;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+.kart-ner {
+  color: white;
+  font-size: 30px;
+  line-height: 1.1;
+}
+.kart-tailbar {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.kart-shoshgo {
+  margin-top: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(8px);
+  color: white;
+  font-size: 12px;
+  padding: 8px 14px;
+  width: fit-content;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kart-1 {
+  background-image:
+    linear-gradient(to top, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 55%),
+    url("../images/huvsgul.png");
+}
+.kart-2 {
+  background-image:
+    linear-gradient(to top, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 55%),
+    url("../images/terkh.jpeg");
+}
+.kart-3 {
+  background-image:
+    linear-gradient(to top, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 55%),
+    url("../images/horgo.jpg");
+}
+.kart-4 {
+  background-image:
+    linear-gradient(to top, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 55%),
+    url("../images/amar.jpeg");
+}
+

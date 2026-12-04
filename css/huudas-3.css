@@ -1,0 +1,139 @@
+/* huudas 3 */
+.huudas-3 {
+  margin: 0;
+  background-color: #e6f0ef;
+}
+.huudas-3-tolgoi {
+  margin: 0;
+  padding: 115px 32px 32px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.huudas-3-zuun p {
+  margin: 0;
+  color: #236679;
+  font-size: 11px;
+}
+.huudas-3-zuun h3 {
+  margin: 0;
+  color: #17333a;
+  font-size: 64px;
+}
+.huudas-3-baruun {
+  margin-right: 30px;
+  color: #53696e;
+}
+
+.huudas-3-gol {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 32px 32px 64px;
+}
+
+.udruud {
+  flex: 1;
+  margin: 0;
+  background-color: white;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.udur {
+  flex: 1;
+  display: flex;
+  min-height: 131px;
+  border-bottom: 1px solid #e3ecec;
+}
+.udur:last-child {
+  border-bottom: none;
+}
+
+.udur-dugaar {
+  width: 64px;
+  padding: 28px;
+}
+.udur-dugaar h3 {
+  margin: 0;
+  font-size: 28px;
+  color: #c3d0d0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.udur-medeelel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 20px 28px 20px 0;
+}
+.udur-medeelel p,
+.udur-medeelel h4 {
+  margin: 0;
+}
+.udur-gazar {
+  color: #236679;
+  font-size: 11px;
+}
+.udur-medeelel h4 {
+  color: #17333a;
+  font-size: 22px;
+}
+.udur-tailbar {
+  color: #5b6b6e;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.udur-nemelt {
+  color: #17333a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tugsgul-kart {
+  flex: 0 0 296px;
+  min-height: 520px;
+  background-image:
+    linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0) 60%),
+    url("../images/77.bg.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+.tugsgul-bichig {
+  padding: 22px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.tugsgul-jijig p {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #d7ed86;
+}
+.tugsgul-garchig h3 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.15;
+}
+.tugsgul-tailbar p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.8);
+}
+
