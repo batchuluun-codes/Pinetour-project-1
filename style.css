@@ -1125,3 +1125,133 @@ body {
 .footer {
   border-top-color: rgba(255, 255, 255, 0.12);
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* tablet, utas */
+@media (max-width: 900px) {
+  .tolgoi {
+    flex-wrap: wrap;
+    justify-content: center;
+    height: auto;
+    gap: 14px;
+    padding: 16px;
+  }
+  .tses {
+    order: 3;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+  }
+  .huudas-1-gol {
+    padding: 72px 20px 40px;
+  }
+  .tom-garchig h1 {
+    font-size: 44px;
+  }
+  .tom-garchig br,
+  .gol-tailbar br,
+  .huudas-2-baruun br,
+  .huudas-3-baruun br,
+  .h7-hoid-tailbar br {
+    display: none;
+  }
+  .tovchnuud {
+    flex-wrap: wrap;
+  }
+  .medeeluud {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .huudas-2-tolgoi,
+  .huudas-3-tolgoi {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 72px 20px 24px;
+  }
+  .huudas-2-zuun h3,
+  .huudas-3-zuun h3,
+  .une-garchig,
+  .h5-t2,
+  .h6-t2 {
+    font-size: 40px;
+  }
+  .huudas-2-baruun,
+  .huudas-3-baruun {
+    margin-right: 0;
+  }
+  .huudas-2-gol {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 440px;
+    margin: 0 20px;
+    padding-bottom: 72px;
+  }
+  .kart {
+    padding: 24px;
+  }
+  .huudas-3-gol {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px 20px 72px;
+  }
+  .udur-dugaar {
+    padding: 28px 16px;
+  }
+  .udur-medeelel {
+    padding-right: 20px;
+  }
+  .tugsgul-kart {
+    flex: none;
+    height: 420px;
+  }
+  .huudas-4 {
+    padding: 72px 20px;
+  }
+  .bagtsuud {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .bagts-1,
+  .bagts-2,
+  .bagts-3 {
+    flex: none;
+    width: 100%;
+  }
+  .huudas-5 {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 72px 20px;
+    gap: 32px;
+  }
+  .h5-boxes {
+    grid-template-columns: 1fr;
+  }
+  .huudas-6-box {
+    flex-direction: column;
+    margin: 0 20px 72px;
+  }
+  .h6-b-text {
+    padding: 40px 24px 0;
+  }
+  .h6-button {
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 24px 24px 40px;
+  }
+  .aav {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .b-7-1 {
+    width: auto;
+    flex: 1;
+  }
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
